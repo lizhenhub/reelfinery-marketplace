@@ -1,0 +1,21 @@
+Reelfinery — Plugin License
+
+Copyright (c) 2026 Reelfinery. All rights reserved.
+
+This repository contains marketplace metadata, connection configuration and
+skill prompt/reference files for the Reelfinery hosted service.
+
+Permission is granted to install, use and redistribute these files unmodified,
+for the purpose of connecting to the Reelfinery service (https://reelfinery.com).
+
+You may NOT:
+  - resell, relicense or charge for access to these files or the service;
+  - clone, rebrand or operate a competing service using these files;
+  - remove or alter copyright, attribution or license notices.
+
+The Reelfinery service itself — including all server-side code, pipelines and
+model integrations — is proprietary and not included in this repository.
+
+THE FILES ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. IN NO EVENT
+SHALL THE AUTHORS BE LIABLE FOR ANY CLAIM ARISING FROM USE OF THESE FILES
+OR THE SERVICE.

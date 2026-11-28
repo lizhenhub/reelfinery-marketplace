@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "reelfinery",
+  "displayName": "Reelfinery",
+  "version": "1.2.0",
+  "description": "51 AI media tools: video, image, voice, music, sound effects, 3D. One MCP endpoint + a director skill that plans for free, quotes the credit cost, then delivers finished MP4/PNG/WAV/GLB files.",
+  "author": {
+    "name": "Reelfinery",
+    "email": "support@reelfinery.com",
+    "url": "https://reelfinery.com"
+  },
+  "homepage": "https://reelfinery.com",
+  "documentationUrl": "https://reelfinery.com/docs/",
+  "supportUrl": "https://reelfinery.com/docs/",
+  "privacyPolicyUrl": "https://reelfinery.com/legal/",
+  "repository": "https://github.com/lizhenhub/reelfinery-marketplace",
+  "keywords": ["video", "image", "voice", "music", "sound-effects", "3d", "avatar", "media", "mcp"],
+  "metadata": {
+    "audience": "creators, marketers, small businesses, affiliate marketers, agencies",
+    "billing": "Credits. New accounts get 100 free credits (no card). Pay-per-use packs; only successful generations are charged."
+  },
+  "mcpServers": {
+    "reelfinery": {
+      "type": "http",
+      "url": "https://reelfinery.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${user_config.api_key}"
+      }
+    }
+  },
+  "userConfig": {
+    "api_key": {
+      "type": "string",
+      "title": "Reelfinery API key",
+      "description": "Your rfk_ key. Sign up at reelfinery.com (100 free credits, no card), then Account page → Create API key.",
+      "required": true,
+      "sensitive": true
+    }
+  }
+}
