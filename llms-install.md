@@ -36,7 +36,7 @@ Alternatively, Cline can use **OAuth 2.0** instead of a static key: add `https:/
 
 After saving the config, confirm the connection works:
 
-- In the Cline panel, open **MCP Servers** — `reelfinery` should show as connected with **51 tools** available.
+- In the Cline panel, open **MCP Servers** — `reelfinery` should show as connected with **52 tools** available.
 - Or run `cline mcp` and check that `reelfinery` is enabled.
 - Test with a cheap read-only tool first, e.g. `list_voices` or `get_account_balance`. A successful response means the key and transport are correct.
 
