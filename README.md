@@ -33,6 +33,8 @@ When enabling the plugin, Claude Code prompts you for your **API key** — paste
 > Prefer adding the server manually? Any MCP client works:
 > `claude mcp add --transport http reelfinery https://reelfinery.com/mcp` (Bearer key header), or add `https://reelfinery.com/mcp` as a custom connector in Claude Desktop — OAuth 2.0 sign-in supported.
 
+**Using Cline?** Reelfinery is a hosted remote server — no local setup. Add it via **MCP Servers → Remote Servers**: URL `https://reelfinery.com/mcp`, transport **Streamable HTTP**, then either paste your `rfk_` key as an `Authorization: Bearer` header or click Authorize to sign in with OAuth 2.0. Step-by-step instructions for agents are in [`llms-install.md`](llms-install.md).
+
 ## What it costs
 
 - **Credits, pay-per-use.** New accounts start with 100 free credits.
