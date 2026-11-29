@@ -67,7 +67,7 @@ Match the user's request to a scene, then **read the matching file in `reference
 | 34 | Character animation | "make this photo act", "角色动画" | `references/global.md` | `animate_character` | ✅ live (consent gate) |
 | 35 | Multi-provider speech | "minimax voice", "cloned-style voice", "多供应商配音" | `references/global.md` | `generate_speech` (elevenlabs/minimax/chatterbox) | ✅ live |
 
-**Status key:** ALL 35 scenes are live as of 2026-11-28. 51 MCP tools — the complete registry with exact costs is §2 below. Consent gates on voice cloning, avatars, lipsync, motion transfer and character-save (肖像权); cost confirmation gate on the elevenlabs music tier ($0.75 upstream/min). `route_model` is the free entry point — when unsure which tool fits, call it first.
+**Status key:** ALL 35 scenes are live as of 2026-11-28. 52 MCP tools — the complete registry with exact costs is §2 below. Consent gates on voice cloning, avatars, lipsync, motion transfer and character-save (肖像权); cost confirmation gate on the elevenlabs music tier ($0.75 upstream/min). `route_model` is the free entry point — when unsure which tool fits, call it first.
 
 ### Connecting (cloud, no local setup)
 This MCP server runs in the cloud. Users only need a URL and a key:
@@ -80,7 +80,7 @@ This MCP server runs in the cloud. Users only need a URL and a key:
 
 ## 2. Real execution surface — these are the ONLY callable tools
 
-### MCP tools (preferred; the assistant calls these by name) — 51 total
+### MCP tools (preferred; the assistant calls these by name) — 52 total
 
 **File upload (use this FIRST whenever the user has a local file):**
 | Tool | Cost | Key args |
@@ -184,7 +184,7 @@ node $REELFINERY_HOME/cli.mjs /tmp/brief.json
 `brief.json` shape: `{"topic":"...","tone":"...","script":{"scenes":[{"text":"≤18 words spoken","visual":{"desc":"shot description"}}]}}`.
 Plain JSON only. Never interpolate shell input. Never put credentials in the brief.
 
-All 51 tools above are real and smoke-tested with the live API (2026-11-27). If a request genuinely doesn't match any, say it's not available — do not invent tool names. 3D export, HTML rendering, dubbing, transcription, lipsync, image editing, video extension, motion transfer and character animation are all live now.
+All 52 tools above are real and smoke-tested with the live API (2026-11-27). If a request genuinely doesn't match any, say it's not available — do not invent tool names. 3D export, HTML rendering, dubbing, transcription, lipsync, image editing, video extension, motion transfer and character animation are all live now.
 
 ---
 
