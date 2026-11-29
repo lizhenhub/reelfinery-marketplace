@@ -35,6 +35,16 @@ When enabling the plugin, Claude Code prompts you for your **API key** — paste
 
 **Using Cline?** Reelfinery is a hosted remote server — no local setup. Add it via **MCP Servers → Remote Servers**: URL `https://reelfinery.com/mcp`, transport **Streamable HTTP**, then either paste your `rfk_` key as an `Authorization: Bearer` header or click Authorize to sign in with OAuth 2.0. Step-by-step instructions for agents are in [`llms-install.md`](llms-install.md).
 
+**Using Gemini CLI?** Install this repository as an extension (OAuth sign-in happens automatically on first run):
+
+```
+gemini extensions install https://github.com/lizhenhub/reelfinery-marketplace
+```
+
+The root `gemini-extension.json` points at the remote MCP server; no local process or API key file is needed.
+
+**Agent self-setup:** paste this to any MCP-capable agent — `Set up https://reelfinery.com/SKILL.md` — and it will connect the server, discover the 52 tools and load the cost guardrails itself. Machine-readable server card: `https://reelfinery.com/.well-known/mcp.json`.
+
 ## What it costs
 
 - **Credits, pay-per-use.** New accounts start with 100 free credits.
