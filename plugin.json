@@ -1,0 +1,27 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "reelfinery",
+  "version": "1.2.0",
+  "description": "52 hosted AI media tools over one MCP endpoint — video, image, 251 named voices, music, sound effects, avatars and 3D. Includes a 35-scene director skill that quotes the exact credit cost before any paid generation.",
+  "author": {
+    "name": "Reelfinery",
+    "email": "support@reelfinery.com",
+    "url": "https://reelfinery.com"
+  },
+  "homepage": "https://reelfinery.com/docs/",
+  "repository": "https://github.com/lizhenhub/reelfinery-marketplace",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "video-generation",
+    "image-generation",
+    "text-to-speech",
+    "voice-cloning",
+    "music-generation",
+    "3d",
+    "ai-media",
+    "claude",
+    "cursor"
+  ]
+}
