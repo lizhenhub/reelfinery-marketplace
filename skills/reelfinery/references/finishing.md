@@ -16,7 +16,7 @@ Say the cost first, then call. If the user wants the cutout composited onto a ne
 ## Workflow
 1. If the user's asset is local → `upload_asset` → get public URL.
 2. State the credit cost.
-4. Call the tool, report the returned file + the `💳 扣费` line.
+4. Call the tool, report the returned file + the `💳 Charged` line.
 
 ## Honest boundary
 - These are single effects, not a node-based editor. Chaining is done by calling multiple tools in sequence.
