@@ -67,7 +67,7 @@ Match the user's request to a scene, then **read the matching file in `reference
 | 34 | Character animation | "make this photo act", "角色动画" | `references/global.md` | `animate_character` | ✅ live (consent gate) |
 | 35 | Multi-provider speech | "minimax voice", "cloned-style voice", "多供应商配音" | `references/global.md` | `generate_speech` (elevenlabs/minimax/chatterbox) | ✅ live |
 
-**Status key:** ALL 35 scenes are live as of 2026-11-28. 52 MCP tools — the complete registry with exact costs is §2 below. Consent gates on voice cloning, avatars, lipsync, motion transfer and character-save (likeness rights); cost confirmation gate on the elevenlabs music tier ($0.75 upstream/min). `route_model` is the free entry point — when unsure which tool fits, call it first.
+**Status key:** ALL 35 scenes are live as of 2026-11-28. 52 MCP tools — the complete registry with exact costs is §2 below. Consent gates on voice cloning, avatars, lipsync, motion transfer and character-save (likeness rights); cost confirmation gate on the premium elevenlabs music tier (billed per started minute). `route_model` is the free entry point — when unsure which tool fits, call it first.
 
 ### Connecting (cloud, no local setup)
 This MCP server runs in the cloud. Users only need a URL and a key:
