@@ -2,7 +2,7 @@
 
 Turn a one-line idea into a **finished, ready-to-post** video, image, voiceover, ad, song or 3D model — without leaving Claude Code.
 
-**52 AI media tools** over one hosted MCP endpoint:
+**57 AI media tools** over one hosted MCP endpoint:
 
 | Category | What you get |
 |---|---|
@@ -28,7 +28,7 @@ When enabling the plugin, Claude Code prompts you for your **API key** — paste
 
 1. Sign up at **[reelfinery.com](https://reelfinery.com)** — you get **100 free credits, no card required**
 2. Open your **Account page → Create API key**, copy the `rfk_...` value
-3. Paste it into the prompt. Done — all 52 tools are live in Claude Code.
+3. Paste it into the prompt. Done — all 57 tools are live in Claude Code.
 
 > Prefer adding the server manually? Any MCP client works:
 > `claude mcp add --transport http reelfinery https://reelfinery.com/mcp` (Bearer key header), or add `https://reelfinery.com/mcp` as a custom connector in Claude Desktop — OAuth 2.0 sign-in supported.
@@ -43,7 +43,7 @@ gemini extensions install https://github.com/lizhenhub/reelfinery-marketplace
 
 The root `gemini-extension.json` points at the remote MCP server; no local process or API key file is needed.
 
-**Agent self-setup:** paste this to any MCP-capable agent — `Set up https://reelfinery.com/SKILL.md` — and it will connect the server, discover the 52 tools and load the cost guardrails itself. Machine-readable server card: `https://reelfinery.com/.well-known/mcp.json`.
+**Agent self-setup:** paste this to any MCP-capable agent — `Set up https://reelfinery.com/SKILL.md` — and it will connect the server, discover the 57 tools and load the cost guardrails itself. Machine-readable server card: `https://reelfinery.com/.well-known/mcp.json`.
 
 ## What it costs
 

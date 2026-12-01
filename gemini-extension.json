@@ -1,7 +1,7 @@
 {
   "name": "reelfinery",
   "version": "1.0.0",
-  "description": "Reelfinery: 52 hosted AI media tools — text/image-to-video, image generation, 251 named voices, voice cloning, music, sound effects, avatars, lipsync, transcription and text-to-3D. Quote cost before generating.",
+  "description": "Reelfinery: 57 hosted AI media tools — text/image-to-video, image generation, 251 named voices, voice cloning, music, sound effects, avatars, lipsync, transcription and text-to-3D. Quote cost before generating.",
   "mcpServers": {
     "reelfinery": {
       "httpUrl": "https://reelfinery.com/mcp",

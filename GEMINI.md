@@ -1,6 +1,6 @@
 # Reelfinery — Gemini CLI context
 
-Reelfinery exposes 52 hosted AI media tools over one MCP endpoint at `https://reelfinery.com/mcp` (Streamable HTTP). Authentication is OAuth 2.0 with dynamic client registration + PKCE — Gemini CLI discovers and registers automatically on first 401. A Bearer `rfk_` key from https://reelfinery.com/account/ also works via the `Authorization` header.
+Reelfinery exposes 57 hosted AI media tools over one MCP endpoint at `https://reelfinery.com/mcp` (Streamable HTTP). Authentication is OAuth 2.0 with dynamic client registration + PKCE — Gemini CLI discovers and registers automatically on first 401. A Bearer `rfk_` key from https://reelfinery.com/account/ also works via the `Authorization` header.
 
 ## Rules
 

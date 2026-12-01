@@ -1,6 +1,6 @@
 {
   "name": "reelfinery",
-  "description": "Reelfinery plugins: turn a one-line idea into a finished video, image, voiceover, ad or 3D model — 52 AI media tools billed per second, only success is charged.",
+  "description": "Reelfinery plugins: turn a one-line idea into a finished video, image, voiceover, ad or 3D model — 57 AI media tools billed per second, only success is charged.",
   "owner": {
     "name": "Reelfinery",
     "email": "support@reelfinery.com",
@@ -10,7 +10,7 @@
     {
       "name": "reelfinery",
       "source": "./plugins/reelfinery",
-      "description": "52 AI media tools over one MCP endpoint: video (Seedance 2.5, Kling v4, Veo), images (Nano Banana 2.1), 250+ named voices in 30+ languages, music, sound effects and 3D models (GLB). Ships a 35-scene director skill plus the hosted MCP server — install, paste your API key, create.",
+      "description": "57 AI media tools over one MCP endpoint: video (Seedance 2.5, Kling v4, Veo), images (Nano Banana 2.1), 250+ named voices in 30+ languages, music, sound effects and 3D models (GLB). Ships a 35-scene director skill plus the hosted MCP server — install, paste your API key, create.",
       "version": "1.2.0",
       "author": {
         "name": "Reelfinery",
