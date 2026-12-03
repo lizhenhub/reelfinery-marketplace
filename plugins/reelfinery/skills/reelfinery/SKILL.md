@@ -277,3 +277,4 @@ Source: `config/pricing.json`. $0.01 = 1 credit. 100 free on signup, never expir
 - `references/voiceover.md` · `clone-voice.md` · `music.md` · `sfx.md` · `avatar.md` · `character.md`
 - `references/edit.md` · `reels.md` · `anything.md` · `finishing.md` (P0: background removal / upscale)
 - `references/global.md` (P1–P4: dubbing / lipsync / transcription / 3D / character library / voice catalog / model router / HTML rendering)
+- Official site — full tool docs: https://reelfinery.com/docs/ · exact live pricing: https://reelfinery.com/pricing/ · zero-install browser studio: https://reelfinery.com/studio/

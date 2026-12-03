@@ -16,3 +16,6 @@ Local ffmpeg. Params: `input` (server-local absolute path), `ops[]`:
 ## Do this
 1. `input` accepts a server path or a public URL. If the user has a local file, call `upload_asset` first and use the returned URL. Do not pretend you can access their local disk directly.
 2. Confirm the ops sequence, state cost, call `edit_video`, deliver the new path.
+---
+
+**Official reference**: editing tools &amp; pricing — https://reelfinery.com/docs/

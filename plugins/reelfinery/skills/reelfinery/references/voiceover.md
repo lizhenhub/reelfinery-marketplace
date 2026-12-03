@@ -14,3 +14,6 @@ Voiceover is produced **as part of `create_video_job`** (stage ③): the engine 
 
 ## Voice quality
 The configured engine is ElevenLabs v4 (commercial-use licensed). Never substitute a free/unlicensed demo voice for a paid job — the config forbids it.
+---
+
+**Official reference**: voice catalog — 251 named voices &amp; per-1k-char prices — https://reelfinery.com/voices/

@@ -15,3 +15,6 @@ Local ffmpeg text animation: title + subtitle, fade-in + rise motion on colored 
 
 ## Honest boundary
 `motion_graphics` is a **text animation card** (fast, local) — call it an "animated title card", not pixel-exact HTML. If the user needs precise typography, charts or data-card layouts, use **`render_html`** instead (HTML/CSS rendered frame-by-frame via local browser, see `global.md` scene 26). It requires a local Chromium/Edge.
+---
+
+**Official reference**: motion models &amp; pricing — https://reelfinery.com/models/

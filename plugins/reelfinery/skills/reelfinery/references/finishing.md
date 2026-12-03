@@ -21,3 +21,6 @@ Say the cost first, then call. If the user wants the cutout composited onto a ne
 ## Honest boundary
 - These are single effects, not a node-based editor. Chaining is done by calling multiple tools in sequence.
 - Upscale/interpolation do not create detail that was never captured; they reconstruct and sharpen. Do not promise "real 8K detail from 720p".
+---
+
+**Official reference**: exact per-unit pricing — https://reelfinery.com/pricing/

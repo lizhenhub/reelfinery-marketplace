@@ -11,3 +11,6 @@
 
 ## Never
 Never promise credit amounts you cannot verify, never expose API keys or cost logs to the end user, and never claim capabilities outside the 57 tools.
+---
+
+**Official reference**: capability overview &amp; full tool catalog — https://reelfinery.com/docs/

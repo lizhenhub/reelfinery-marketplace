@@ -107,3 +107,6 @@ This is the competitor's strongest moat — save a character once (face + outfit
 - Smoke-tested 2026-11-27, real files: qwen3 Vivian 51KB/$0.005 · qwen3flash Ethan 255KB · seed vivi 46KB · inworld Luna 128KB · inworldMax Hana 95KB · gemini Kore 294KB · design_voice 38KB/$0.005 · minimax 68KB · chatterbox 161KB.
 - This is how we answer "the competitor has 2,143 voices": **251 named voices from official enums (8 providers) + preview_voice audition + 4 unlimited-voice entries (omnivoice attributes / qwen3 voice-design / chatterbox reference audio / clone_voice)**. The named-count gap is closed on quality breadth; the remaining honest gap is a hosted audition UI (competitor streams samples in-browser; our preview costs one generation fee) and Cartesia/Fish catalogs (not on WaveSpeed).
 - CORRECTED claim (do not regress): MiniMax has 17 system voices per schema, not 400+. The earlier "400+" figure was a language/voice confusion and is banned.
+---
+
+**Official reference**: advanced scenes &amp; full tool docs — https://reelfinery.com/docs/

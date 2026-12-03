@@ -16,3 +16,6 @@ The MCP tool REJECTS calls without `consentConfirmed:true`. Before passing it:
 
 ## Do this
 1. Consent check → 2. state cost → 3. call `clone_voice` → 4. deliver MP3 path.
+---
+
+**Official reference**: voice catalog &amp; live pricing — https://reelfinery.com/voices/

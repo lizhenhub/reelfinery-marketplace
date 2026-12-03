@@ -11,3 +11,6 @@
 
 ## Adding a presenter
 If the user wants an on-screen talking presenter, use `create_avatar` (consent gate required) with a photo + voice track, then offer the film flow. Default UGC ads are presenter-free (product shots, text, voiceover) unless they ask otherwise.
+---
+
+**Official reference**: UGC ad use cases — https://reelfinery.com/use-cases/

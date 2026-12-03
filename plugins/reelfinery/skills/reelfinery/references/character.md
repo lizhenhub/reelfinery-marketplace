@@ -16,3 +16,6 @@ Seedance reference-to-video. Params: `prompt`, `character` (saved name from the 
 
 ## Honest boundary
 Consistency is strong but not pixel-perfect — different poses/lighting can drift. If the user needs an exact character sheet saved per account, use the persistent character library: `save_character` stores named characters, then pass `character:"Mia"` — the stored stills and appearance notes are re-applied automatically.
+---
+
+**Official reference**: character consistency guide — https://reelfinery.com/docs/

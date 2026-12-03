@@ -25,3 +25,6 @@ Current pipeline does NOT auto-mix music into `create_video_job` output. If they
 | lyria-pro | 0.25 | Google Lyria 3 Pro — cheapest full song |
 | elevenlabs | 3.00 | Music v2.5 long-form — 🔴 cost gate |
 generate_song engines: lyria-pro $0.25 (cheapest song) / minimax $0.45 / lyria $0.30 / mureka $0.70 (requires lyrics).
+---
+
+**Official reference**: music tiers &amp; exact credit costs — https://reelfinery.com/pricing/

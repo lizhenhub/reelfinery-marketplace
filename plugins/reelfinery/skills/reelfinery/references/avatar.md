@@ -17,3 +17,6 @@ Seedance 2.5 talking-avatar. Params: `image` (portrait public HTTPS URL), `audio
 
 ## Note
 If they don't have a hosted voice track, produce one first via `voiceover.md` flow, then feed the resulting file through `upload_asset` to get a public URL for the avatar.
+---
+
+**Official reference**: talking-avatar demos — https://reelfinery.com/showcase/

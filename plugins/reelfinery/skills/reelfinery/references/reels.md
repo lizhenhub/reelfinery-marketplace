@@ -15,3 +15,6 @@ Local ffmpeg: silence detection finds standalone segments → crop to 9:16 → o
 
 ## Honest boundary
 Highlights are found by silence detection (heuristic), not semantic understanding. Captions are NOT auto-burned today — offer `edit_video` with an SRT as a follow-up if needed.
+---
+
+**Official reference**: short-video use cases — https://reelfinery.com/use-cases/

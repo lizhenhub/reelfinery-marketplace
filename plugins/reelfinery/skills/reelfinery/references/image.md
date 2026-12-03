@@ -34,3 +34,6 @@
 | grok | 0.24 | Grok Imagine Image v2.0 |
 | nano-banana-pro | 0.42 | highest quality, up to 4k |
 edit_image engines: seedream $0.10 / gptimage $0.20 (GPT Image 2.6, supports mask_image) / kontext $0.24 / nbpro $0.42.
+---
+
+**Official reference**: image models &amp; real per-image prices — https://reelfinery.com/models/

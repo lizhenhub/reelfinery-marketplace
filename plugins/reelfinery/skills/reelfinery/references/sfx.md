@@ -15,3 +15,6 @@ ElevenLabs SFX v3, commercial license. Params: `prompt`, `durationSec` (0.5–30
 
 ## Note
 SFX files are separate MP3s today — auto-muxing into a video at timestamps is a follow-up. If the user wants them in a video, say they'll receive the audio file and offer to wire muxing next.
+---
+
+**Official reference**: sound-effect pricing — https://reelfinery.com/pricing/

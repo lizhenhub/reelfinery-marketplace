@@ -17,3 +17,6 @@
 
 ## Approval continues into production
 If approved, go to `film.md` and pause again at storyboard and at each shot. Never treat plan approval as a blank cheque for the whole film.
+---
+
+**Official reference**: previews, credits &amp; plans — https://reelfinery.com/pricing/

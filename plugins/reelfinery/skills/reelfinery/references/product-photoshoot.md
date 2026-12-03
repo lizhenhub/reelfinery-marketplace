@@ -13,3 +13,6 @@ Google Nano Banana 2.1 edit. Params: `images[]` (public HTTPS URLs of the produc
 2. Write 4–6 angle prompts yourself (free): hero shot, macro detail, in-use, lifestyle, scale, packaging.
 3. State cost (×N images), call `product_photoshoot` per angle, deliver all image paths.
 4. Offer to turn them into a product film via `film.md`.
+---
+
+**Official reference**: product-photoshoot showcase — https://reelfinery.com/showcase/

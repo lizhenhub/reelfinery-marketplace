@@ -36,3 +36,6 @@ Real video is produced only when the server runs in cinematic mode (Seedance). I
 | veo-pro | 1.30 | Veo 3.1 Pro | flagship |
 | hailuo-pro | 1.50 | Hailuo 2.3 Pro | 6/10s |
 Quote the tier price before calling. hailuo tiers ignore aspect/resolution.
+---
+
+**Official reference**: video engines compared with real prices — https://reelfinery.com/models/

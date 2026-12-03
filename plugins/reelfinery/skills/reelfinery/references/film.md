@@ -24,3 +24,6 @@ For "just make me the whole ad" requests, use `create_campaign_video` instead of
 3. Optional: `save_brand` + pass `brand` so every shot carries the same visual style; pass `anchorImage` (public URL) to fix the hero look.
 4. Poll with `get_campaign` (jobId). Takes 3-10 min — tell the user before starting.
 Engines: seedance-2.5 (108cr/s, best consistency) | kling (47cr/s, 4K) | economy (42cr/s, Seedance Flash) | kling-flash (29cr/s, cheapest). Real quote for 4 shots x 4s: flagship $17.74 / kling $7.98 / economy $7.18 / flash $5.10 (flags +40cr +6cr anchor). Always use estimate_generation — never quote from memory.
+---
+
+**Official reference**: film engines compared with real prices — https://reelfinery.com/models/
